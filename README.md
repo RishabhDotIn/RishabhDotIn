@@ -1,35 +1,28 @@
 # Rishabh Singh
 
-Full-stack engineer. I work across React interfaces, the APIs and data models
-behind them, and the sync layer that keeps two clients in agreement.
+Computer Science and Engineering student at Chitkara University, graduating in 2028. I build backend and full-stack applications, with a focus on real-time collaboration, APIs, and data persistence.
 
-The clearest example is **[PenPaper](https://github.com/RishabhDotIn/PenPaper)**,
-an infinite whiteboard with live rooms, an offline PWA, and Google Drive sync.
-It runs at [penpaper-j09r.onrender.com](https://penpaper-j09r.onrender.com).
+[LinkedIn](https://www.linkedin.com/in/rishabh-singh-1b08a3348/) · [Email](mailto:rishabhsingrajput109@gmail.com) · [LeetCode](https://leetcode.com/u/RishabhDotIn/)
 
-## Selected work
+## Selected projects
 
-| Project | What it does | Stack |
-| --- | --- | --- |
-| [PenPaper](https://github.com/RishabhDotIn/PenPaper) | Infinite whiteboard with shared rooms, offline support, and Drive sync. [Live](https://penpaper-j09r.onrender.com) | Next.js, React, TypeScript, Postgres, Redis, Kafka, Yjs |
-| [Reyna](https://github.com/RishabhDotIn/Reyna) | Voice assistant that runs on local hardware: speech in, local model, speech out | Python, Ollama, ChromaDB, SQLite, ONNX |
-| [Examiner](https://github.com/RishabhDotIn/examiner) | Computer-based testing platform with a server-synced timer and autosave every 3 seconds | React, TypeScript, Node.js, Socket.IO |
+### [PenPaper](https://github.com/RishabhDotIn/PenPaper)
 
-Also built [Gradion](https://github.com/RishabhDotIn/Gradion), an academic
-evaluation suite with teacher and student dashboards, and
-[ytlive](https://github.com/RishabhDotIn/ytlive), a YouTube live chat bot with
-points, leaderboards, and minigames.
+An infinite whiteboard with real-time collaboration, offline editing, and Google Drive sync. I worked on quadtree-based hit testing and pointer handling in a two-person team. Built with TypeScript, Next.js, Yjs, and Socket.IO. [Live demo](https://penpaper-j09r.onrender.com/b/demo)
 
-## Stack
+### [Examiner](https://github.com/RishabhDotIn/examiner)
 
-<img src="https://skillicons.dev/icons?i=java,python,ts,react,nextjs,nodejs,express,postgres,redis,linux,git" alt="Java, Python, TypeScript, React, Next.js, Node.js, Express, Postgres, Redis, Linux, Git" />
+A computer-based testing platform that restores exam progress after an interruption and prioritizes unseen questions in practice tests. Built with React, Express, Prisma, and PostgreSQL.
 
-## Background
+### [Voice-Mail-AOSP](https://github.com/RishabhDotIn/Voice-Mail-AOSP)
 
-- B.E. Computer Science and Engineering, Chitkara University
-- Somnium Hackathon, runner-up (top 2 of 400+)
-- Smart India Hackathon, internal qualifier
+An Android dialer with live voicemail and on-device transcription. Built in Java with native C audio integration and tested on the POCO F6. [APK releases](https://github.com/RishabhDotIn/Voice-Mail-AOSP/releases)
 
-## Contact
+### [Reyna](https://github.com/RishabhDotIn/Reyna)
 
-[Email](mailto:rishabhsingrajput109@gmail.com) | [LinkedIn](https://www.linkedin.com/in/rishabh-singh-1b08a3348/) | [LeetCode](https://leetcode.com/u/RishabhDotIn/)
+A Python desktop voice assistant that runs speech recognition, language model inference, and speech synthesis locally. It retrieves context from past conversations with ChromaDB and routes commands to desktop tools.
+
+## Hackathons
+
+- First runner-up out of 400+ teams at Somnium 2025.
+- Cleared the university-level round of Smart India Hackathon 2025.
